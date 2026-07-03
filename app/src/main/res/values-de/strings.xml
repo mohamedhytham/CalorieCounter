@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ... النصوص الموجودة ... -->
+    <string name="app_name">Kalorienzähler</string>
+    <string name="today">Heute</string>
+    <string name="calories">Kalorien</string>
+    <string name="carbs">Kohlenhydrate</string>
+    <string name="protein">Protein</string>
+    <string name="fat">Fett</string>
+    <string name="gram">g</string>
+    <string name="kcal">kcal</string>
+    <string name="daily_calories">Tägliche Kalorien</string>
+    <string name="meal_details">Mahlzeitendetails</string>
+    <string name="add_meal">Mahlzeit hinzufügen</string>
+    <string name="no_meals">Heute keine Mahlzeiten aufgezeichnet</string>
+    <string name="total">Gesamt</string>
+    <string name="search_food">Lebensmittel suchen...</string>
+    <string name="amount">Menge</string>
+    <string name="note">Notiz (optional)</string>
+    <string name="add">Hinzufügen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="meal_type">Mahlzeitentyp</string>
+    <string name="breakfast">Frühstück</string>
+    <string name="lunch">Mittagessen</string>
+    <string name="dinner">Abendessen</string>
+    <string name="snack">Snack</string>
+    <string name="morning_snack">Morgensnack</string>
+    <string name="afternoon_snack">Nachmittagssnack</string>
+    <string name="late_snack">Abendsnack</string>
+    <string name="language">Sprache</string>
+    <string name="select_language">Sprache auswählen</string>
+
+    <!-- ✅ أضف النصوص الجديدة -->
+    <string name="arabic">Arabisch</string>
+    <string name="english">Englisch</string>
+    <string name="french">Französisch</string>
+    <string name="spanish">Spanisch</string>
+    <string name="german">Deutsch</string>
+</resources>

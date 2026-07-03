@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ... النصوص الموجودة ... -->
+    <string name="app_name">حاسبة السعرات</string>
+    <string name="today">اليوم</string>
+    <string name="calories">السعرات الحرارية</string>
+    <string name="carbs">الكاربوهيدرات</string>
+    <string name="protein">البروتين</string>
+    <string name="fat">الدهون</string>
+    <string name="gram">غ</string>
+    <string name="kcal">سعرة</string>
+    <string name="daily_calories">السعرات الحرارية اليومية</string>
+    <string name="meal_details">تفاصيل الوجبات</string>
+    <string name="add_meal">إضافة وجبة</string>
+    <string name="no_meals">لا توجد وجبات مسجلة اليوم</string>
+    <string name="total">الإجمالي الكلي</string>
+    <string name="search_food">ابحث عن الطعام...</string>
+    <string name="amount">الكمية</string>
+    <string name="note">ملاحظة (اختياري)</string>
+    <string name="add">إضافة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="meal_type">نوع الوجبة</string>
+    <string name="breakfast">فطور</string>
+    <string name="lunch">غداء</string>
+    <string name="dinner">عشاء</string>
+    <string name="snack">سناك</string>
+    <string name="morning_snack">سناك صباحي</string>
+    <string name="afternoon_snack">سناك مسائي</string>
+    <string name="late_snack">سناك ليلي</string>
+    <string name="language">اللغة</string>
+    <string name="select_language">اختر اللغة</string>
+
+    <!-- ✅ أضف النصوص الجديدة -->
+    <string name="arabic">العربية</string>
+    <string name="english">الإنجليزية</string>
+    <string name="french">الفرنسية</string>
+    <string name="spanish">الإسبانية</string>
+    <string name="german">الألمانية</string>
+</resources>
